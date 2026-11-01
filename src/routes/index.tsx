@@ -133,6 +133,14 @@ const faqSchema = {
         text: "Yes. Spiti is one of our core Himachal routes. We plan realistic Spiti circuits with attention to road openings (Kunzum Pass), acclimatisation, and village stays rather than rushed checklist itineraries.",
       },
     },
+    {
+      "@type": "Question",
+      name: "What does a Himachal Pradesh tour with Mountain Delights include?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Our Himachal Pradesh tours focus on varied landscapes from Kinnaur apple orchards and Spiti plateaus to quieter valleys like Tirthan and Jibhi. We plan small-group or private itineraries around road conditions, seasons, and local homestays rather than fixed packages. Enquire for a custom route.",
+      },
+    },
   ],
 };
 
@@ -389,6 +397,12 @@ function Home() {
               Yes. Spiti is a core Himachal route for us. We plan realistic circuits
               with attention to road openings (Kunzum), acclimatisation and village
               stays — not rushed checklist tours.
+            </dd>
+          </div>
+          <div>
+            <dt className="font-serif text-xl">Himachal Pradesh tours?</dt>
+            <dd className="mt-2 text-foreground/80 leading-relaxed">
+              Yes. Himachal offers the most varied mountain experiences — from Kinnaur views and Spiti deserts to quieter valleys. We plan custom small-group or private routes around real conditions, not fixed packages.
             </dd>
           </div>
         </dl>
