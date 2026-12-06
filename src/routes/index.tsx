@@ -149,17 +149,17 @@ export const Route = createFileRoute("/")({
     meta: [
       {
         title:
-          "Indian Himalaya Tour | Ladakh Trip Planner & Small Group Mountain Travel | Mountain Delights",
+          "Indian Himalaya Tour | Ladakh Trip Planner & Small Group Mountain Travel India | Mountain Delights",
       },
       {
         name: "description",
         content:
-          "Plan an honest Indian Himalaya tour or use our Ladakh trip planner for small-group mountain travel across Ladakh, Himachal Pradesh, Uttarakhand, Sikkim and Western Ghats. Real routes, local guides, unhurried journeys with Mountain Delights.",
+          "Plan an honest Indian Himalaya tour or use our practical Ladakh trip planner for small-group mountain travel across Ladakh, Himachal Pradesh, Uttarakhand, Sikkim and Western Ghats. Real routes, local guides, unhurried journeys with Mountain Delights.",
       },
       {
         property: "og:title",
         content:
-          "Indian Himalaya Tour | Ladakh Trip Planner & Small Group Mountain Travel | Mountain Delights",
+          "Indian Himalaya Tour | Ladakh Trip Planner & Small Group Mountain Travel India | Mountain Delights",
       },
       {
         property: "og:description",
@@ -173,7 +173,7 @@ export const Route = createFileRoute("/")({
       {
         name: "twitter:title",
         content:
-          "Indian Himalaya Tour | Ladakh Trip Planner & Small Group Mountain Travel | Mountain Delights",
+          "Indian Himalaya Tour | Ladakh Trip Planner & Small Group Mountain Travel India | Mountain Delights",
       },
       {
         name: "twitter:description",
