@@ -3,7 +3,6 @@ import type {} from "@tanstack/react-start";
 import { destinations, guides } from "@/lib/destinations";
 
 const BASE_URL = "https://www.mountaindelights.in";
-const LASTMOD = new Date().toISOString().slice(0, 10);
 
 export const Route = createFileRoute("/sitemap.xml")({
   server: {
@@ -37,7 +36,7 @@ export const Route = createFileRoute("/sitemap.xml")({
         const urls = paths
           .map(
             (p) =>
-              `  <url>\n    <loc>${BASE_URL}${p.path}</loc>\n    <lastmod>${LASTMOD}</lastmod>\n    <changefreq>${p.changefreq}</changefreq>\n    <priority>${p.priority}</priority>\n  </url>`,
+              `  <url>\n    <loc>${BASE_URL}${p.path}</loc>\n    <changefreq>${p.changefreq}</changefreq>\n    <priority>${p.priority}</priority>\n  </url>`,
           )
           .join("\n");
         const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>`;
